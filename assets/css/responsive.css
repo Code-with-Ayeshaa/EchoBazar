@@ -1,0 +1,60 @@
+/* ১. মোবাইল (ফোন) - ০ থেকে ৫৭৫px */
+@media screen and (max-width: 575px) {
+    .heroText {
+    text-align: center;
+    }
+    
+    .heroText h1 {
+        font-size: 30px;
+        line-height: 100%;
+
+    }
+    .heroText h3 {
+    font-size: 23px;
+    line-height: 18%;
+    }
+    .heroText p {
+    font-size: 10px;
+    margin-bottom: 10px;
+    }
+
+    #counterSection {
+    padding: 50px 0;
+    }
+
+    #shopSection .productCart {
+    margin-bottom: 20px;
+    }
+    .counter-number {
+    font-weight: 400;
+    font-size: 40px !important;
+    }
+    .counter-label {
+    font-size: 14px;
+    }
+    .counter-item.animated {
+    margin-bottom: 20px;
+    }
+    .blogCard {
+    margin-bottom: 20px;
+    }
+    .preefooterBox {
+    margin-bottom: 20px;
+    height: 220px;
+    }
+}
+
+/* *Tablet* */
+@media screen and (min-width: 576px) and (max-width: 767px) {}
+
+/* *Tablet Large* */
+@media screen and (min-width: 768px) and (max-width: 991px) {}
+
+/* *Laptop* */
+@media screen and (min-width: 992px) and (max-width: 1199px) {}
+
+/* *Desktop* */
+@media screen and (min-width: 1200px) and (max-width: 1399px) {}
+
+/* *Extra Large Display* */
+@media screen and (min-width: 1400px) {}
